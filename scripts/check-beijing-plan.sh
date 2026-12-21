@@ -28,4 +28,14 @@ grep -q '4天3晚' "$PLAN"
 test "$(grep -Ec '^###? *(Day|第) *[1-4] *(天)?' "$PLAN")" -eq 4
 grep -Eq '合计|总计' "$PLAN"
 
+# 借鉴内容：主题线路、住宿片区、预算档位与来源时效
+grep -q '主题分档' "$PLAN"
+grep -q '文艺小众线' "$PLAN"
+grep -q '住宿片区' "$PLAN"
+grep -q '望京' "$PLAN"
+grep -q '穷游基准' "$PLAN"
+grep -q '舒适版' "$PLAN"
+grep -q '来源与时效' "$PLAN"
+grep -q '2026' "$PLAN"
+
 echo "beijing plan checks passed"
